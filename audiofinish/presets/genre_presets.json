@@ -1,0 +1,82 @@
+{
+  "Sleep/Ambient": {
+    "target_lufs": -18.0,
+    "highpass_hz": 28.0,
+    "eq": [
+      {"type": "low_shelf", "frequency_hz": 120.0, "gain_db": -1.5, "q": 0.707},
+      {"type": "peak", "frequency_hz": 650.0, "gain_db": -0.8, "q": 0.9},
+      {"type": "high_shelf", "frequency_hz": 8500.0, "gain_db": -1.2, "q": 0.707}
+    ],
+    "artifact_notches": [
+      {"frequency_hz": 9200.0, "gain_db": -2.0, "q": 5.0},
+      {"frequency_hz": 11200.0, "gain_db": -1.5, "q": 4.0}
+    ],
+    "compressor": {"threshold_db": -24.0, "ratio": 1.6, "attack_ms": 25.0, "release_ms": 220.0},
+    "stereo_width": 1.18,
+    "limiter_ceiling_db": -1.0
+  },
+  "Lo-fi": {
+    "target_lufs": -14.0,
+    "highpass_hz": 35.0,
+    "eq": [
+      {"type": "low_shelf", "frequency_hz": 160.0, "gain_db": 1.2, "q": 0.707},
+      {"type": "peak", "frequency_hz": 3200.0, "gain_db": -1.0, "q": 1.1},
+      {"type": "high_shelf", "frequency_hz": 9500.0, "gain_db": -2.2, "q": 0.707}
+    ],
+    "artifact_notches": [
+      {"frequency_hz": 8700.0, "gain_db": -2.0, "q": 4.5},
+      {"frequency_hz": 10800.0, "gain_db": -1.8, "q": 5.0}
+    ],
+    "compressor": {"threshold_db": -20.0, "ratio": 2.2, "attack_ms": 18.0, "release_ms": 180.0},
+    "stereo_width": 1.08,
+    "limiter_ceiling_db": -1.0
+  },
+  "Cinematic": {
+    "target_lufs": -16.0,
+    "highpass_hz": 30.0,
+    "eq": [
+      {"type": "low_shelf", "frequency_hz": 90.0, "gain_db": 1.5, "q": 0.707},
+      {"type": "peak", "frequency_hz": 1800.0, "gain_db": -0.8, "q": 0.8},
+      {"type": "high_shelf", "frequency_hz": 10000.0, "gain_db": 0.8, "q": 0.707}
+    ],
+    "artifact_notches": [
+      {"frequency_hz": 9600.0, "gain_db": -1.5, "q": 4.0},
+      {"frequency_hz": 11800.0, "gain_db": -1.7, "q": 4.5}
+    ],
+    "compressor": {"threshold_db": -22.0, "ratio": 1.9, "attack_ms": 30.0, "release_ms": 260.0},
+    "stereo_width": 1.22,
+    "limiter_ceiling_db": -1.0
+  },
+  "Acoustic": {
+    "target_lufs": -14.0,
+    "highpass_hz": 45.0,
+    "eq": [
+      {"type": "low_shelf", "frequency_hz": 110.0, "gain_db": -0.8, "q": 0.707},
+      {"type": "peak", "frequency_hz": 2600.0, "gain_db": 1.2, "q": 0.9},
+      {"type": "high_shelf", "frequency_hz": 9000.0, "gain_db": 0.6, "q": 0.707}
+    ],
+    "artifact_notches": [
+      {"frequency_hz": 8800.0, "gain_db": -1.2, "q": 5.0},
+      {"frequency_hz": 10300.0, "gain_db": -1.4, "q": 4.5}
+    ],
+    "compressor": {"threshold_db": -19.0, "ratio": 1.8, "attack_ms": 16.0, "release_ms": 160.0},
+    "stereo_width": 1.05,
+    "limiter_ceiling_db": -1.0
+  },
+  "Pop/Rock": {
+    "target_lufs": -9.0,
+    "highpass_hz": 40.0,
+    "eq": [
+      {"type": "low_shelf", "frequency_hz": 100.0, "gain_db": 0.8, "q": 0.707},
+      {"type": "peak", "frequency_hz": 3500.0, "gain_db": 1.0, "q": 1.0},
+      {"type": "high_shelf", "frequency_hz": 10500.0, "gain_db": 1.2, "q": 0.707}
+    ],
+    "artifact_notches": [
+      {"frequency_hz": 9100.0, "gain_db": -1.0, "q": 5.0},
+      {"frequency_hz": 11500.0, "gain_db": -1.2, "q": 4.5}
+    ],
+    "compressor": {"threshold_db": -17.0, "ratio": 3.0, "attack_ms": 8.0, "release_ms": 120.0},
+    "stereo_width": 1.12,
+    "limiter_ceiling_db": -1.0
+  }
+}
